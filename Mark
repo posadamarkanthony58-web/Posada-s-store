@@ -1,0 +1,204 @@
+
+# Define the folder and files
+folder_path = "/mnt/data/posadas_store"
+os.makedirs(folder_path, exist_ok=True)
+
+# HTML content (updated version from previous response)
+html_content = """<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posada's Store</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #fff8f0;
+            color: #333;
+        }
+        header {
+            background: #ff4081;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #ff4081, #ffeb3b);
+            color: white;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2em;
+        }
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .feature {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+            overflow: hidden;
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-card h3 {
+            margin: 10px 0 5px;
+        }
+        .product-card p {
+            margin: 0 0 10px;
+        }
+        .product-card button {
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        .pricing-table {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .price-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+        }
+        .price-card h3 {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #ff4081;
+            color: white;
+        }
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .features, .gallery, .pricing-table {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>Posada's Store</header>
+    
+    <section class="hero">
+        <h1>Delicious Ice Cream & Trendy Shoes</h1>
+        <p>Your one-stop shop for sweet treats and stylish steps!</p>
+    </section>
+
+    <section class="section">
+        <h2>Why Choose Us?</h2>
+        <div class="features">
+            <div class="feature"><h3>Premium Quality</h3><p>Fresh ingredients and top brands.</p></div>
+            <div class="feature"><h3>Affordable Prices</h3><p>Enjoy the best deals every day.</p></div>
+            <div class="feature"><h3>Fast Delivery</h3><p>Get your orders quickly and safely.</p></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Our Products</h2>
+        <div class="gallery">
+            <div class="product-card">
+                <img src="image1.jpg" alt="Cookies & Cream Shake">
+                <h3>Cookies & Cream Shake</h3>
+                <p>₱35</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="image2.jpg" alt="Oreo Blast">
+                <h3>Oreo Blast</h3>
+                <p>₱35</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="image3.jpg" alt="Choco-Caramel Shake">
+                <h3>Choco-Caramel Shake</h3>
+                <p>₱35</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Pricing</h2>
+        <div class="pricing-table">
+            <div class="price-card">
+                <h3>Ice Cream Cups</h3>
+                <p>₱35 each</p>
+            </div>
+            <div class="price-card">
+                <h3>Shoes</h3>
+                <p>Starting at ₱500</p>
+            </div>
+            <div class="price-card">
+                <h3>Combo Bundle</h3>
+                <p>₱520 (Shoes + Ice Cream)</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Contact Us: <a href="tel:09634417431">0963 441 7431</a></p>
+        <p>Location: Barangay San Isidro, Quezon City, Philippines</p>
+        <p>Order Now: <a href="https://m.me/yourpage">Messenger</a> | <a href="https://wa.me/639634417431">WhatsApp</a></p>
+        <p>&copy; 2025 Posada's Store</p>
+    </footer>
+</body>
+</html>
+"""
+
+# Save the HTML file
+html_path = os.path.join(folder_path, "index.html")
+with open(html_path, "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+# Create a ZIP file
+zip_path = "/mnt/data/posadas_store.zip"
+with ZipFile(zip_path, 'w') as zipf:
+    zipf.write(html_path, arcname="index.html")
+
+zip_path
